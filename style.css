@@ -1,0 +1,114 @@
+body {
+    background-color: #0b0b0bfb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+
+.todo-container {
+    background-color: #161616f9;
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    box-shadow:
+        0 0 20px rgba(0, 212, 255, 0.15),
+        0 0 40px rgba(0, 212, 255, 0.1);
+}
+
+
+h2 {
+    color: #fffffffb;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.171);
+}
+
+#todo-input {
+    background-color: #222222f2;
+    border: 1px solid #333;
+    color: #fff;
+}
+
+#todo-input:focus {
+    background-color: #252525fa;
+    border-color: #00d4ff;
+    box-shadow: 0 0 8px rgba(0, 212, 255, 0.5);
+    color: #fffffffb;
+}
+
+/* add button */
+.add-btn {
+    background-color: #00d4ff;
+    color: #000;
+    font-weight: bold;
+    border: none;
+}
+
+.add-btn:hover {
+    background-color: #0099cc;
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.8);
+}
+
+/* filter buttons group */
+.btn-group {
+    background: #1b1b1b;
+    border-radius: 14px;
+    padding: 4px;
+    gap: 4px;
+}
+
+
+#todo-input::placeholder {
+    color: #ffffff;
+    text-shadow: 0 0 6px rgba(0, 212, 255, 0.8);
+
+}
+
+#todo-input:focus::placeholder {
+    opacity: 0.4;
+}
+
+.filter-btn {
+    flex: 1;
+    background: transparent;
+    color: #888;
+    border: none;
+    border-radius: 10px !important;
+    padding: 8px 0;
+    font-size: 14px;
+    transition: all 0.25s ease;
+}
+
+.filter-btn:hover {
+    color: #fff;
+    background: rgba(0, 212, 255, 0.08);
+}
+
+
+.filter-btn.active {
+    background-color: #00d4ff ;
+    color: #000 ;
+    font-weight: 600;
+    box-shadow: 0 0 12px rgba(0, 212, 255, 0.6);
+}
+
+/* todo items */
+.list-group-item {
+    background-color: #1e1e1e ;
+    border: 1px solid #2a2a2a ;
+    margin-bottom: 10px;
+    border-radius: 10px ;
+    transition: 0.3s;
+}
+
+.list-group-item span {
+    color: #00d4ff ;
+    text-shadow: 0 0 5px rgba(0, 212, 255, 0.2);
+}
+
+/* completed task */
+.text-decoration-line-through span {
+    color: #005f73 ;
+    opacity: 0.6;
+}
